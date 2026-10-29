@@ -1,0 +1,1 @@
+Apache-2.0 · [Repository](https://github.com/mohamed-ashraf-elsaed/aletheia-mem) · [npm](https://www.npmjs.com/package/aletheia-mem) · [Docs site](https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/) · Generated from `docs/`; edit the Markdown in the repository.
