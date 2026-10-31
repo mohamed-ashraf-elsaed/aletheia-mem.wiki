@@ -112,7 +112,7 @@ The code runs `claude -p --output-format json --no-session-persistence --tools "
 
 For the server, set the same variables in the environment of the process. For a systemd service that means `Environment=` lines. See [Run as a service](Run-Aletheia-as-a-background-service-systemd-launchd-Docker).
 
-The Settings page also has provider fields. I found no code that reads the saved values when the provider is built. Use environment variables.
+Version 0.1.10 showed provider fields on the Settings page, but no code read the saved values, so they were removed. Use environment variables.
 
 ## Fallback chain
 
@@ -176,7 +176,7 @@ What the redaction does not cover:
 
 ### Embeddings are separate
 
-Semantic search and fact vectors use an optional package, `@huggingface/transformers`. They need no provider. They run only from `aletheia compress`, `aletheia embed` and `aletheia search --semantic`, and only when the package can be found. The first use downloads a model, about 35 MB according to the code comment. In a temporary home, my first `aletheia compress` with no provider set created a 34 MB model folder at `~/.aletheia/models`, because the package was available on this machine. That is a network download you did not configure a provider for. Set `ALETHEIA_EMBED_FACTS=0` to skip it in `aletheia compress`. Without the package installed, none of this runs.
+Semantic search and fact vectors use an optional package, `@huggingface/transformers`. They need no provider. They run from `aletheia embed` and `aletheia search --semantic` (which you start on purpose) and, only if you set `ALETHEIA_EMBED_FACTS=1`, from `aletheia compress`. The first use downloads a model, about 35 MB according to the code comment, into `~/.aletheia/models`. Without the package installed, none of this runs. `aletheia compress` creates no embeddings by default, so it makes no download.
 
 ## Output language
 

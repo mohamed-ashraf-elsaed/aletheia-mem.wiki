@@ -77,7 +77,7 @@ With no provider, Aletheia extracts facts with a rule-based extractor and makes 
 | `ALETHEIA_FACT_MAX_EPISODES` | `20` | Most episodes in one extraction batch. |
 | `ALETHEIA_FACT_CHAR_BUDGET` | `12000` | Most characters in one extraction batch. |
 | `ALETHEIA_PRICE_IN_PER_1K`, `ALETHEIA_PRICE_OUT_PER_1K` | `0` | Your price per 1000 tokens, used for cost estimates. Aletheia sets no vendor price. |
-| `ALETHEIA_EMBED_FACTS` | unset | `0` stops `aletheia compress` from creating embeddings. |
+| `ALETHEIA_EMBED_FACTS` | unset | `1` lets `aletheia compress` create embeddings for new facts. Off by default, because the first use downloads a model. |
 
 ## Optional embeddings
 
@@ -103,7 +103,7 @@ Runtime settings live in the `settings` table of `hub.db`, under the key `ui.set
 | `context.facts` | enum | `auto` | `auto`, `on`, `off` | Facts in the session-start context. `off` lists none. `on` lists up to 10 active facts. `auto` lists a fact only if it came from a provider, has confidence 0.6 or more, or comes from a pinned observation. |
 | `rules.reviewDays` | integer | `90` | 7 to 730 | Days after which an unconfirmed rule gets a re-check flag. |
 
-The form lists seven more keys: `provider`, `providers`, `factBudget.maxEpisodes`, `factBudget.maxChars`, `redaction`, `excludedProjects` and `apiKey`. They are saved in the table, but in version 0.1.10 I found no code that reads the saved value. The active values come from the environment variables above, and redaction always runs. A fresh hub shows placeholder values for them in the form (`1`, `100`, `false`), which are not the active values.
+These three are the only runtime settings. Version 0.1.10 also showed `provider`, `providers`, `factBudget.maxEpisodes`, `factBudget.maxChars`, `redaction`, `excludedProjects` and `apiKey` in the form, but no code read them, so they were removed. The provider, its chain and key, the fact budgets and the excluded projects are environment variables (see above), and redaction always runs. A value saved under one of the removed keys stays in the table and does nothing.
 
 ```
 $ curl -s -X PUT http://127.0.0.1:37790/api/hub/settings -H "Content-Type: application/json" \
