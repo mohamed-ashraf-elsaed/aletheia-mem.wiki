@@ -80,4 +80,4 @@ measured context-economics line counts only what is actually listed.
 
 ---
 
-This page is generated from [`docs/33-facts.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/33-facts.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/33-facts.html
+This page is generated from [`docs/33-facts.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/33-facts.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/33-facts.html

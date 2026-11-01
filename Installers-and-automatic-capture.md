@@ -356,4 +356,4 @@ signal and falls back to the session-end table when that has rows and there is n
 
 ---
 
-This page is generated from [`docs/25-installers.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/25-installers.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/25-installers.html
+This page is generated from [`docs/25-installers.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/25-installers.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/25-installers.html

@@ -290,4 +290,4 @@ in the `search` MCP tool), so pruning old memories is a query. Memory rows alrea
 
 ---
 
-This page is generated from [`docs/03-http-api.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/03-http-api.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/03-http-api.html
+This page is generated from [`docs/03-http-api.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/03-http-api.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/03-http-api.html

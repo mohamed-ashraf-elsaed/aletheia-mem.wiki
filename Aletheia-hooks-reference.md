@@ -235,4 +235,4 @@ Two behaviors of 0.1.10 to know. First, when one file has drifted, the command e
 
 ---
 
-This page is generated from [`docs/reference/hooks.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/reference/hooks.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/reference/hooks.html
+This page is generated from [`docs/reference/hooks.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/reference/hooks.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/reference/hooks.html

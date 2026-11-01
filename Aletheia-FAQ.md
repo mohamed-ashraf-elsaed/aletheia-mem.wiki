@@ -181,4 +181,4 @@ Run `aletheia doctor`. It checks the server, the hooks for each tool, the spool,
 
 ---
 
-This page is generated from [`docs/start/faq.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/start/faq.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/start/faq.html
+This page is generated from [`docs/start/faq.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/start/faq.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/start/faq.html

@@ -246,4 +246,4 @@ aletheia rules suggestions
 
 ---
 
-This page is generated from [`docs/concepts/rules.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/concepts/rules.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/concepts/rules.html
+This page is generated from [`docs/concepts/rules.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/concepts/rules.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/concepts/rules.html

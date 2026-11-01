@@ -30,4 +30,4 @@ This project's own code is also Apache-2.0, per [LICENSE](https://github.com/moh
 
 ---
 
-This page is generated from [`docs/dependencies.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/dependencies.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/dependencies.html
+This page is generated from [`docs/dependencies.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/dependencies.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/dependencies.html

@@ -96,4 +96,4 @@ browser-based client passes the Origin check.
 
 ---
 
-This page is generated from [`docs/30-remote-mcp.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/30-remote-mcp.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/30-remote-mcp.html
+This page is generated from [`docs/30-remote-mcp.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/30-remote-mcp.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/30-remote-mcp.html

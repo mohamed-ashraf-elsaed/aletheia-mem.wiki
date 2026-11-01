@@ -197,4 +197,4 @@ Nothing in these steps changes the claude-mem database.
 
 ---
 
-This page is generated from [`docs/guides/migrate-from-claude-mem.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/guides/migrate-from-claude-mem.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/guides/migrate-from-claude-mem.html
+This page is generated from [`docs/guides/migrate-from-claude-mem.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/guides/migrate-from-claude-mem.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/guides/migrate-from-claude-mem.html

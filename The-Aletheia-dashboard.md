@@ -115,4 +115,4 @@ Open http://127.0.0.1:37997/?demo=1. The `?demo=1` part shows a banner that says
 
 ---
 
-This page is generated from [`docs/start/dashboard.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/start/dashboard.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/start/dashboard.html
+This page is generated from [`docs/start/dashboard.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/start/dashboard.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/start/dashboard.html

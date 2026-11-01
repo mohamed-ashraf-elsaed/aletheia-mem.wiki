@@ -219,4 +219,4 @@ The `(no aletheia hooks)` label on the hooks line is the installer's own wording
 
 ---
 
-This page is generated from [`docs/tools/claude-code.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/tools/claude-code.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/tools/claude-code.html
+This page is generated from [`docs/tools/claude-code.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/tools/claude-code.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/tools/claude-code.html

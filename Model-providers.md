@@ -211,4 +211,4 @@ The order of precedence is: the project's saved language, then the saved `defaul
 
 ---
 
-This page is generated from [`docs/guides/model-providers.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/guides/model-providers.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/guides/model-providers.html
+This page is generated from [`docs/guides/model-providers.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/guides/model-providers.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/guides/model-providers.html

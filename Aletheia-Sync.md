@@ -241,4 +241,4 @@ keeps payloads off the audit table, and offers the optional E2EE mode in §29.6 
 
 ---
 
-This page is generated from [`docs/29-sync.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/29-sync.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/29-sync.html
+This page is generated from [`docs/29-sync.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/29-sync.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/29-sync.html

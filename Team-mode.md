@@ -89,4 +89,4 @@ behaviour. The task file carries the real command output. Nothing here was measu
 
 ---
 
-This page is generated from [`docs/31-team.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/31-team.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/31-team.html
+This page is generated from [`docs/31-team.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/31-team.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/31-team.html

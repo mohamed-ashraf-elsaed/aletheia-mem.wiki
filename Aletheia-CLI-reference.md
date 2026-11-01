@@ -270,4 +270,4 @@ There is no `aletheia settings` command. Runtime settings such as `facts.minConf
 
 ---
 
-This page is generated from [`docs/reference/cli.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/reference/cli.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/reference/cli.html
+This page is generated from [`docs/reference/cli.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/reference/cli.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/reference/cli.html

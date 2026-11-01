@@ -230,4 +230,4 @@ See [CLI reference](Aletheia-CLI-reference) and [Backup, export and import](Back
 
 ---
 
-This page is generated from [`docs/tools/other-tools.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/tools/other-tools.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/tools/other-tools.html
+This page is generated from [`docs/tools/other-tools.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/tools/other-tools.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/tools/other-tools.html

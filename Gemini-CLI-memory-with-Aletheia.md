@@ -156,4 +156,4 @@ Uninstall removes the `aletheia` MCP entry only if it is Aletheia's, the managed
 
 ---
 
-This page is generated from [`docs/tools/gemini-cli.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/tools/gemini-cli.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/tools/gemini-cli.html
+This page is generated from [`docs/tools/gemini-cli.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/tools/gemini-cli.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/tools/gemini-cli.html

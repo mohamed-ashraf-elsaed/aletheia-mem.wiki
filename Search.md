@@ -173,4 +173,4 @@ Keyword latency on a large store: at 50,000 synthetic rows, keyword search p95 i
 
 ---
 
-This page is generated from [`docs/concepts/search.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/concepts/search.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/concepts/search.html
+This page is generated from [`docs/concepts/search.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/concepts/search.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/concepts/search.html

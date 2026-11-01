@@ -202,4 +202,4 @@ One limit follows from how the hooks work. A hook or CLI command on your host op
 
 ---
 
-This page is generated from [`docs/guides/run-as-a-service.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/guides/run-as-a-service.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/guides/run-as-a-service.html
+This page is generated from [`docs/guides/run-as-a-service.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/guides/run-as-a-service.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/guides/run-as-a-service.html

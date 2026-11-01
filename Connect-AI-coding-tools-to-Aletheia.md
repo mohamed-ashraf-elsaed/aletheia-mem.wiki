@@ -107,4 +107,4 @@ The README adds that CI runs on Linux, macOS and Windows, that two hook checks (
 
 ---
 
-This page is generated from [`docs/tools/overview.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/tools/overview.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/tools/overview.html
+This page is generated from [`docs/tools/overview.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/tools/overview.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/tools/overview.html

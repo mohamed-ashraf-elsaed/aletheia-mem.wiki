@@ -187,4 +187,4 @@ These are the experiments that did not give the hoped-for result.
 
 ---
 
-This page is generated from [`docs/project/benchmarks.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/project/benchmarks.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/project/benchmarks.html
+This page is generated from [`docs/project/benchmarks.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/project/benchmarks.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/project/benchmarks.html

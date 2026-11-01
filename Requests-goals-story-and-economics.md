@@ -238,4 +238,4 @@ Progress, ETA, request grouping, goal progress, rule strength and read tokens ca
 
 ---
 
-This page is generated from [`docs/32-requests.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/32-requests.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/32-requests.html
+This page is generated from [`docs/32-requests.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/32-requests.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/32-requests.html

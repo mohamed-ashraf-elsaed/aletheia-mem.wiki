@@ -98,4 +98,4 @@ Aletheia is Apache-2.0. A few files come from claude-mem 15.2.0, also Apache-2.0
 
 ---
 
-This page is generated from [`docs/compare/aletheia-vs-claude-mem.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/compare/aletheia-vs-claude-mem.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/compare/aletheia-vs-claude-mem.html
+This page is generated from [`docs/compare/aletheia-vs-claude-mem.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/compare/aletheia-vs-claude-mem.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/compare/aletheia-vs-claude-mem.html

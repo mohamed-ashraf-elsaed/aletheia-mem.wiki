@@ -202,4 +202,4 @@ Limits:
 
 ---
 
-This page is generated from [`docs/guides/backup-export-import.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/guides/backup-export-import.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/guides/backup-export-import.html
+This page is generated from [`docs/guides/backup-export-import.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/guides/backup-export-import.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/guides/backup-export-import.html

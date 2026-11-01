@@ -153,4 +153,4 @@ See [Operations](Operations) for backup and growth, and [Data model](Data-model)
 
 ---
 
-This page is generated from [`docs/reference/configuration.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/reference/configuration.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/reference/configuration.html
+This page is generated from [`docs/reference/configuration.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/reference/configuration.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/reference/configuration.html

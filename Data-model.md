@@ -133,4 +133,4 @@ goal that no longer exists, or when the goal set changed.
 
 ---
 
-This page is generated from [`docs/02-data-model.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/02-data-model.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/02-data-model.html
+This page is generated from [`docs/02-data-model.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/02-data-model.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/02-data-model.html

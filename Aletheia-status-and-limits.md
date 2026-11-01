@@ -117,4 +117,4 @@ Every release is recorded in the [CHANGELOG](https://github.com/mohamed-ashraf-e
 
 ---
 
-This page is generated from [`docs/project/status-and-limits.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/project/status-and-limits.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/project/status-and-limits.html
+This page is generated from [`docs/project/status-and-limits.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/project/status-and-limits.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/project/status-and-limits.html

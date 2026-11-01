@@ -2,7 +2,7 @@
 
 Aletheia (aletheia-mem) is a free, local memory and rules hub for AI coding tools such as Claude Code, Codex CLI, Cursor, Gemini CLI, Windsurf and OpenCode. One SQLite store is read over MCP, REST or CLI. Apache-2.0, no account, no telemetry. Status: alpha.
 
-Start with the [Introduction](Introduction-to-Aletheia-a-local-memory-hub-for-AI-coding-tools) and the [Quickstart](Quickstart). This wiki is generated from the Markdown in [`docs/`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/tree/main/docs); the same pages are on the [documentation site](https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/).
+Start with the [Introduction](Introduction-to-Aletheia-a-local-memory-hub-for-AI-coding-tools) and the [Quickstart](Quickstart). This wiki is generated from the Markdown in [`docs/`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/tree/main/docs); the same pages are on the [documentation site](https://aletheia.mohamedashrafelsaed.com/docs/).
 
 ### Get started
 
@@ -79,4 +79,4 @@ Start with the [Introduction](Introduction-to-Aletheia-a-local-memory-hub-for-AI
 
 ---
 
-[Repository](https://github.com/mohamed-ashraf-elsaed/aletheia-mem) · [npm](https://www.npmjs.com/package/aletheia-mem) · [llms.txt](https://mohamed-ashraf-elsaed.github.io/aletheia-mem/llms.txt) · [Changelog](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/CHANGELOG.md)
+[Repository](https://github.com/mohamed-ashraf-elsaed/aletheia-mem) · [npm](https://www.npmjs.com/package/aletheia-mem) · [llms.txt](https://aletheia.mohamedashrafelsaed.com/llms.txt) · [Changelog](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/CHANGELOG.md)

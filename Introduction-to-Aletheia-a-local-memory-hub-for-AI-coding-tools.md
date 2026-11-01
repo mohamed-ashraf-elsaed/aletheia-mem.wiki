@@ -93,4 +93,4 @@ The landing page of the project writes the name as `ἀλήθεια · a-lethe �
 
 ---
 
-This page is generated from [`docs/start/introduction.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/start/introduction.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/start/introduction.html
+This page is generated from [`docs/start/introduction.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/start/introduction.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/start/introduction.html

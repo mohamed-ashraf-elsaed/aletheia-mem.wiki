@@ -212,4 +212,4 @@ snapshot after any `409`.
 
 ---
 
-This page is generated from [`docs/06-frontend.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/06-frontend.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/06-frontend.html
+This page is generated from [`docs/06-frontend.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/06-frontend.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/06-frontend.html

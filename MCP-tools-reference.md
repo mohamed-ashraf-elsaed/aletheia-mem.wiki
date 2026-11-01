@@ -282,4 +282,4 @@ An unknown list returns `No list named "<name>".`
 
 ---
 
-This page is generated from [`docs/reference/mcp-tools.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/reference/mcp-tools.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/reference/mcp-tools.html
+This page is generated from [`docs/reference/mcp-tools.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/reference/mcp-tools.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/reference/mcp-tools.html

@@ -83,4 +83,4 @@ None of these numbers can be set beside Aletheia's Recall@5. The pages above do 
 
 ---
 
-This page is generated from [`docs/compare/memory-tools.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/compare/memory-tools.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/compare/memory-tools.html
+This page is generated from [`docs/compare/memory-tools.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/compare/memory-tools.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/compare/memory-tools.html

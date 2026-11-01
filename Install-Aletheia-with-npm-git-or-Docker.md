@@ -284,4 +284,4 @@ These files can appear there:
 
 ---
 
-This page is generated from [`docs/start/installation.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/start/installation.md). Edit the Markdown in the repository, not the wiki. Site version: https://mohamed-ashraf-elsaed.github.io/aletheia-mem/docs/start/installation.html
+This page is generated from [`docs/start/installation.md`](https://github.com/mohamed-ashraf-elsaed/aletheia-mem/blob/main/docs/start/installation.md). Edit the Markdown in the repository, not the wiki. Site version: https://aletheia.mohamedashrafelsaed.com/docs/start/installation.html
